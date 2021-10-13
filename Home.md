@@ -52,3 +52,54 @@
 1. **remove()**	Removes the first item with the specified value
 1. **reverse()**	Reverses the order of the list
 1. **sort()**	Sorts the list
+
+***
+
+## String
+
+1. **count()**	Returns the number of times a specified value occurs in a string
+1. **endswith()**	Returns true if the string ends with the specified value
+1. **find()**	Searches the string for a specified value and returns the position of where it was found
+1. **index()**	Searches the string for a specified value and returns the position of where it was found
+1. **join()**	Joins the elements of an iterable to the end of the string
+1. **replace()**	Returns a string where a specified value is replaced with a specified value
+1. **rfind()**	Searches the string for a specified value and returns the last position of where it was found
+1. **split()**	Splits the string at the specified separator, and returns a list
+1. **splitlines()**	Splits the string at line breaks and returns a list
+1. **strip()**	Returns a trimmed version of the string
+1. **translate()**	Returns a translated string
+
+### Verify String Type
+
+1. isalnum()	Returns True if all characters in the string are alphanumeric
+1. isalpha()	Returns True if all characters in the string are in the alphabet
+1. isascii()	Returns True if all characters in the string are ascii characters
+1. isdecimal()	Returns True if all characters in the string are decimals
+1. isdigit()	Returns True if all characters in the string are digits
+1. isidentifier()	Returns True if the string is an identifier
+1. islower()	Returns True if all characters in the string are lower case
+1. isnumeric()	Returns True if all characters in the string are numeric
+
+## Tuple 
+
+1. index() method finds the first occurrence of the specified value. Raises an exception if the value is not found.
+1. count() method returns the number of times a specified value appears in the tuple.
+
+## Set
+
+1. add()	Adds an element to the set
+1. clear()	Removes all the elements from the set
+1. pop()	Removes an element from the set
+1. remove()	Removes the specified element. It will raise an error if the specified item does not exist
+1. discard() method removes the specified item from the set.
+1. update()	Update the set with another set or any other iterable
+
+### Set (Uncommon Methods)
+
+1. difference()	Returns a set containing the difference between two or more sets
+1. intersection()	Returns a set, that is the intersection of two or more sets
+1. union()	Return a set containing the union of sets
+1. symmetric_difference()	Returns a set with the symmetric differences of two sets
+1. isdisjoint()	Returns whether two sets have an intersection or not
+1. issubset()	Returns whether another set contains this set or not
+1. issuperset()	Returns whether this set contains another set or not
